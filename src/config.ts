@@ -3,6 +3,6 @@
 
 export const SITE_TITLE = "Jeroen Grigioni";
 export const SITE_DESCRIPTION =
-  "Personal website with research and teaching.";
+  "Biomedical engineer working in biomechanics, medical imaging, and machine learning. Explore my research and teaching.";
 export const GENERATE_SLUG_FROM_TITLE = true;
 export const TRANSITION_API = true;
