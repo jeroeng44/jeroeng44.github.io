@@ -50,15 +50,16 @@ const researchItems = [
 
 const inPreparationItems = [
   {
-    title: "Bovine B-Mode Ultrasound Experiment",
+    title: "B-Mode Ultrasound Experiment",
     meta: "Current project · First author",
     summary:
-      "Dynamic ultrasound imaging to classify patients with tendinopathy as responders or non-responders to physiotherapy.",
+      "Dynamic ultrasound imaging to classify patients with tendinopathy as responders or non-responders to physiotherapy. I performed testing on ex vivo bovine Achilles tendons, in vivo mouse Achilles tendons, and human Achilles tendons.",
     image: "/bovine-bmode.gif",
     video: "/bovine-bmode.mp4",
-    imageAlt: "Bovine B-mode ultrasound project visualization",
+    imageAlt: "B-mode ultrasound project visualization",
     paperUrl: "",
     repoUrl: "https://github.com/jeroeng44/bovine-bmode",
+    setupUrl: "/research/bmode-setup/",
   },
   {
     title:
@@ -71,6 +72,7 @@ const inPreparationItems = [
     imageAlt: "Dynamic syndesmotic mapping visualization",
     paperUrl: "",
     presentationUrl: "/Presentation_SOC2026.pdf",
+    presentationLabel: "Swiss Orthopaedic Congress 2026 (PDF)",
     repoUrl: "https://github.com/jeroeng44/SyndesmoticMapping",
   },
   {
@@ -84,6 +86,8 @@ const inPreparationItems = [
     imageAlt: "TalaTrack cyclic loading visualization",
     paperUrl: "",
     repoUrl: "https://github.com/jeroeng44/TalaTrack",
+    presentationUrl: "/presentations/itcl-sgo-2026.pdf",
+    presentationLabel: "Swiss Orthopaedic Congress 2026 (PDF)",
   },
   {
     title:
@@ -198,7 +202,17 @@ const ongoingItems = [
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Presentation_SOC2026
+                    {item.presentationLabel}
+                  </a>
+                )
+              }
+              {
+                item.setupUrl && (
+                  <a
+                    class="font-medium underline underline-offset-4 decoration-base-content/40 hover:decoration-base-content"
+                    href={item.setupUrl}
+                  >
+                    Biomechanical setup
                   </a>
                 )
               }

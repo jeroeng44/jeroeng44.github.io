@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="B-Mode Ultrasound — Biomechanical Setup"
+  description="Photo and video of the mouse biomechanical setup for the B-mode ultrasound project."
+  activeNavItem="research"
+>
+  <a href="/research/" class="text-sm underline underline-offset-4">← Back to research</a>
+
+  <header class="mt-8 max-w-3xl">
+    <p class="text-sm text-base-content/60">B-Mode Ultrasound Experiment</p>
+    <h1 class="mt-2 text-4xl font-semibold tracking-tight">Biomechanical setup</h1>
+    <p class="mt-5 text-lg leading-8 text-base-content/80">
+      A closer look at the mouse setup used in the B-mode ultrasound project.
+    </p>
+  </header>
+
+  <div class="mt-10 space-y-10">
+    <figure>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        aria-label="Video of the mouse in the biomechanical setup"
+        class="max-h-[75vh] w-full rounded-sm border border-base-300 bg-black object-contain"
+      >
+        <source src="/projects/bmode/mouse-achilles.mp4" type="video/mp4" />
+        <a href="/projects/bmode/mouse-achilles.mp4">Download the setup video</a>
+      </video>
+      <figcaption class="mt-3 text-sm text-base-content/60">
+        Mouse Achilles setup — video demonstration.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <a href="/projects/bmode/mouse-setup.webp" aria-label="Open the setup photo at full size">
+        <img
+          src="/projects/bmode/mouse-setup.webp"
+          alt="Mouse positioned in the biomechanical apparatus, with the mounting frame and connected equipment visible"
+          width="1600"
+          height="1200"
+          loading="lazy"
+          class="w-full rounded-sm border border-base-300"
+        />
+      </a>
+      <figcaption class="mt-3 text-sm text-base-content/60">
+        This biomechanical setup was used for both calcium imaging with a confocal
+        microscope and ultrasound imaging. The photo shows the setup mounted on
+        the microscope. The calcium and ultrasound signals are then correlated.
+        Select the photo to enlarge it.
+      </figcaption>
+    </figure>
+  </div>
+</BaseLayout>
