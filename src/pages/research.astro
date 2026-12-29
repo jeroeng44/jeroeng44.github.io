@@ -4,6 +4,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 const researchItems = [
   {
     title:
+      "Arthroscopic Inferior Glenohumeral Ligament Reconstruction Provides Biomechanical Multidirectional Stabilizing Effect Comparable With Labral Repair for Shoulder Capsular Attrition",
+    meta: "Arthroscopy · 2026 · Published 29 December",
+    summary:
+      "Cadaveric study comparing arthroscopic inferior glenohumeral ligament reconstruction with comprehensive labral repair for shoulder instability. Reconstruction restored anterior and inferior stability, with overall biomechanical performance comparable to labral repair.",
+    visualLabel: "2026",
+    visualMeta: "Arthroscopy",
+    image: "/ighl-img-4248.jpg",
+    imageAlt: "Cadaveric shoulder setup for the IGHL reconstruction study",
+    paperUrl: "https://doi.org/10.1002/arj.70882",
+    repoUrl: "",
+  },
+  {
+    title:
       "Bilateral External Rotation Torque CT Remains Reliable in Syndesmotic Assessment Despite Lateral Ligament Injury, but Reveals Increased Tibiotalar Rotational Instability",
     meta: "Foot & Ankle Orthopaedics · 2026 · Second author",
     summary:
@@ -88,17 +101,6 @@ const inPreparationItems = [
     repoUrl: "https://github.com/jeroeng44/TalaTrack",
     presentationUrl: "/presentations/itcl-sgo-2026.pdf",
     presentationLabel: "Swiss Orthopaedic Congress 2026 (PDF)",
-  },
-  {
-    title:
-      "Arthroscopic Reconstruction of the Inferior Glenohumeral Ligament Restores Stability in a Cadaveric Shoulder Model of Uni- and Multidirectional Instability: A Comparative Biomechanical Study",
-    meta: "Manuscript in revision",
-    summary:
-      "Comparative cadaveric shoulder study evaluating whether arthroscopic reconstruction of the inferior glenohumeral ligament restores anterior, posterior, and inferior stability relative to intact, Bankart lesion, and Bankart repair conditions.",
-    image: "/ighl-img-4248.jpg",
-    imageAlt: "Cadaveric shoulder setup for the IGHL study",
-    paperUrl: "",
-    repoUrl: "",
   },
   {
     title: "Rabbit Achilles Tendon Potting",
@@ -283,6 +285,14 @@ const ongoingItems = [
     {
       researchItems.map((item) => (
         <article class="grid gap-6 border-b border-base-300 pb-12 md:grid-cols-[14rem_1fr] md:items-start">
+          {item.image ? (
+            <img
+              src={item.image}
+              alt={item.imageAlt}
+              loading="lazy"
+              class="w-full rounded-sm border border-base-300 object-cover"
+            />
+          ) : (
           <div class="flex aspect-[4/3] w-full flex-col justify-between rounded-sm border border-base-300 bg-base-200 p-5">
             <div class="text-xs uppercase tracking-[0.2em] text-base-content/55">
               Publication
@@ -292,6 +302,7 @@ const ongoingItems = [
               <div class="mt-2 text-sm text-base-content/65">{item.visualMeta}</div>
             </div>
           </div>
+          )}
 
           <div class="max-w-3xl">
             <h2 class="text-2xl font-semibold tracking-tight">{item.title}</h2>
