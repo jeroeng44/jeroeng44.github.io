@@ -5,13 +5,12 @@ const researchItems = [
   {
     title:
       "Arthroscopic Inferior Glenohumeral Ligament Reconstruction Provides Biomechanical Multidirectional Stabilizing Effect Comparable With Labral Repair for Shoulder Capsular Attrition",
-    meta: "Arthroscopy · 2026 · Published 29 December",
+    meta: "Arthroscopy · 2026",
     summary:
       "Cadaveric study comparing arthroscopic inferior glenohumeral ligament reconstruction with comprehensive labral repair for shoulder instability. Reconstruction restored anterior and inferior stability, with overall biomechanical performance comparable to labral repair.",
     visualLabel: "2026",
     visualMeta: "Arthroscopy",
-    image: "/ighl-img-4248.jpg",
-    imageAlt: "Cadaveric shoulder setup for the IGHL reconstruction study",
+    setupUrl: "/research/ighl-setup/",
     paperUrl: "https://doi.org/10.1002/arj.70882",
     repoUrl: "",
   },
@@ -285,14 +284,6 @@ const ongoingItems = [
     {
       researchItems.map((item) => (
         <article class="grid gap-6 border-b border-base-300 pb-12 md:grid-cols-[14rem_1fr] md:items-start">
-          {item.image ? (
-            <img
-              src={item.image}
-              alt={item.imageAlt}
-              loading="lazy"
-              class="w-full rounded-sm border border-base-300 object-cover"
-            />
-          ) : (
           <div class="flex aspect-[4/3] w-full flex-col justify-between rounded-sm border border-base-300 bg-base-200 p-5">
             <div class="text-xs uppercase tracking-[0.2em] text-base-content/55">
               Publication
@@ -302,7 +293,6 @@ const ongoingItems = [
               <div class="mt-2 text-sm text-base-content/65">{item.visualMeta}</div>
             </div>
           </div>
-          )}
 
           <div class="max-w-3xl">
             <h2 class="text-2xl font-semibold tracking-tight">{item.title}</h2>
@@ -319,6 +309,16 @@ const ongoingItems = [
                     rel="noreferrer"
                   >
                     paper
+                  </a>
+                )
+              }
+              {
+                item.setupUrl && (
+                  <a
+                    class="font-medium underline underline-offset-4 decoration-base-content/40 hover:decoration-base-content"
+                    href={item.setupUrl}
+                  >
+                    Biomechanical setup
                   </a>
                 )
               }
